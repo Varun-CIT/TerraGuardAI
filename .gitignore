@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Raw SAR satellite data
+*.SAFE/
+*.slc
+*.zip
+
+# ISCE2 intermediate files
+*.cor
+*.unw
+*.int
+*.amp
+*.xml
+*.vrt
+
+# OS files
+.DS_Store
+Thumbs.db
